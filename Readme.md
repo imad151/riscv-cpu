@@ -7,6 +7,8 @@
 
 ## Overview
 
+> The instruction set is a custom 16-bit course design. Despite the repository name, it is not RISC-V.
+
 This project implements a fully functional **16-bit in-order two-stage RISC CPU** in Verilog HDL, simulated using ModelSim Intel FPGA SE 10.5b. The processor features a FETCH/EXECUTE pipeline and supports a complete instruction set including arithmetic, logic, shift, load/store, move, and conditional branch/jump instructions.
 
 A full design report is included as [`compArch.pdf`](./compArch.pdf), covering architecture decisions, implementation details, flag derivations, waveform validation, and program analysis for each task.
@@ -41,7 +43,7 @@ The CPU uses a **two-stage pipeline**:
 
 ```
 .
-├── report.pdf                  # Full design report (start here)
+├── compArch.pdf                # Full design report (start here)
 │
 │   ├── register_file.v         # 8×16-bit register file
 │   └── test_register_file.v    # Testbench — write/read validation
@@ -125,5 +127,5 @@ Full condition encoding (16 entries) is documented in Table 5 of `compArch.pdf`.
 
 ## Author
 
-**Imad Omar** · Student ID: 202311214  
+**Imad Omar**  
 Computer Architecture Lab · May 2026
